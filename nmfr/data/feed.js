@@ -10,12 +10,12 @@
 // A shoe absent from here is absent from the retailer's catalogue, which
 // the site treats as unbuyable. See lib/feed.js.
 //
-// Generated: 2026-12-09T17:50:55Z
-// Matched: 228 of 251 shoes in the database.
+// Generated: 2026-12-10T19:32:11Z
+// Matched: 227 of 251 shoes in the database.
 
 const feed = {
- "generated": "2026-12-09T17:50:55Z",
- "matched": 228,
+ "generated": "2026-12-10T19:32:11Z",
+ "matched": 227,
  "requested": 251,
  "shoes": {
   "act13": {
@@ -40,8 +40,8 @@ const feed = {
    "sizes": 13,
    "inStock": 8,
    "fit": 246720,
-   "womens": "adi18643",
-   "wfit": 3760
+   "womens": "adi18639",
+   "wfit": 3552
   },
   "adi18613": {
    "price": 159.99,
@@ -94,16 +94,16 @@ const feed = {
    "sizes": 13,
    "inStock": 13,
    "fit": 786368,
-   "womens": "adi19023",
+   "womens": "adi20024",
    "wfit": 16376
   },
   "adi18967": {
    "price": 39.99,
    "sale": 31.99,
    "sizes": 13,
-   "inStock": 4,
-   "fit": 688256,
-   "womens": "adi19995",
+   "inStock": 5,
+   "fit": 689280,
+   "womens": "adi20011",
    "wfit": 16376
   },
   "adi18971": {
@@ -146,7 +146,7 @@ const feed = {
    "sizes": 13,
    "inStock": 5,
    "fit": 630912,
-   "womens": "adi20028",
+   "womens": "adi20001",
    "wfit": 16376
   },
   "adi19014": {
@@ -205,8 +205,8 @@ const feed = {
    "price": 129.99,
    "sale": 103.99,
    "sizes": 13,
-   "inStock": 5,
-   "fit": 754176,
+   "inStock": 4,
+   "fit": 753664,
    "womens": "adi19477",
    "wfit": 98300
   },
@@ -214,8 +214,8 @@ const feed = {
    "price": 109.99,
    "sale": 87.99,
    "sizes": 13,
-   "inStock": 9,
-   "fit": 783104
+   "inStock": 8,
+   "fit": 774912
   },
   "adi19450": {
    "price": 219.99,
@@ -329,8 +329,8 @@ const feed = {
    "price": 219.99,
    "sale": null,
    "sizes": 9,
-   "inStock": 5,
-   "fit": 17344,
+   "inStock": 4,
+   "fit": 17280,
    "womens": "alt1231",
    "wfit": 2032
   },
@@ -349,7 +349,7 @@ const feed = {
    "sizes": 12,
    "inStock": 2,
    "fit": 384,
-   "womens": "alt930",
+   "womens": "alt816",
    "wfit": 15480
   },
   "asi15431": {
@@ -417,8 +417,8 @@ const feed = {
    "price": 169.99,
    "sale": 84.99,
    "sizes": 18,
-   "inStock": 10,
-   "fit": 115175
+   "inStock": 9,
+   "fit": 98791
   },
   "asi16277": {
    "price": 124.99,
@@ -433,8 +433,8 @@ const feed = {
    "price": 134.99,
    "sale": 107.99,
    "sizes": 14,
-   "inStock": 11,
-   "fit": 126832,
+   "inStock": 10,
+   "fit": 61296,
    "womens": "asi16684",
    "wfit": 16376
   },
@@ -476,8 +476,8 @@ const feed = {
    "price": 134.99,
    "sale": 107.99,
    "sizes": 14,
-   "inStock": 8,
-   "fit": 362432,
+   "inStock": 9,
+   "fit": 364480,
    "womens": "asi16692",
    "wfit": 8184
   },
@@ -496,8 +496,8 @@ const feed = {
    "sizes": 14,
    "inStock": 12,
    "fit": 126960,
-   "womens": "asi16695",
-   "wfit": 10232
+   "womens": "asi16697",
+   "wfit": 5624
   },
   "asi16624": {
    "price": 139.99,
@@ -505,8 +505,8 @@ const feed = {
    "sizes": 14,
    "inStock": 14,
    "fit": 393200,
-   "womens": "asi16695",
-   "wfit": 10232
+   "womens": "asi16697",
+   "wfit": 5624
   },
   "asi16627": {
    "price": 89.99,
@@ -521,9 +521,9 @@ const feed = {
    "price": 69.99,
    "sale": 55.99,
    "sizes": 14,
-   "inStock": 9,
-   "fit": 52208,
-   "womens": "asi16704",
+   "inStock": 8,
+   "fit": 35824,
+   "womens": "asi16702",
    "wfit": 16376
   },
   "asi16767": {
@@ -532,7 +532,7 @@ const feed = {
    "sizes": 14,
    "inStock": 1,
    "fit": 32,
-   "womens": "asi16790",
+   "womens": "asi16789",
    "wfit": 16376
   },
   "asi16776": {
@@ -638,8 +638,8 @@ const feed = {
    "price": 135,
    "sale": null,
    "sizes": 15,
-   "inStock": 5,
-   "fit": 65776,
+   "inStock": 4,
+   "fit": 65712,
    "womens": "bro3582",
    "wfit": 196606
   },
@@ -717,8 +717,8 @@ const feed = {
    "price": 145,
    "sale": null,
    "sizes": 15,
-   "inStock": 14,
-   "fit": 1441744,
+   "inStock": 15,
+   "fit": 1441776,
    "womens": "bro3780",
    "wfit": 196606
   },
@@ -736,9 +736,9 @@ const feed = {
    "sale": 74.99,
    "sizes": 15,
    "inStock": 4,
-   "fit": 180352,
+   "fit": 166016,
    "womens": "hok3334",
-   "wfit": 10256
+   "wfit": 8208
   },
   "hok3319": {
    "price": 184.99,
@@ -807,8 +807,8 @@ const feed = {
    "price": 144.99,
    "sale": 130.49,
    "sizes": 15,
-   "inStock": 7,
-   "fit": 100288,
+   "inStock": 6,
+   "fit": 67520,
    "womens": "hok3679",
    "wfit": 16376
   },
@@ -852,8 +852,8 @@ const feed = {
    "price": 219.99,
    "sale": null,
    "sizes": 13,
-   "inStock": 8,
-   "fit": 109504,
+   "inStock": 9,
+   "fit": 240576,
    "womens": "hok3870",
    "wfit": 8184
   },
@@ -897,15 +897,15 @@ const feed = {
    "price": 129.99,
    "sale": 116.99,
    "sizes": 12,
-   "inStock": 4,
-   "fit": 1728
+   "inStock": 5,
+   "fit": 5824
   },
   "ino2423": {
    "price": 119.99,
    "sale": 107.99,
    "sizes": 12,
-   "inStock": 7,
-   "fit": 24448
+   "inStock": 8,
+   "fit": 32640
   },
   "ino2490": {
    "price": 129.99,
@@ -922,8 +922,8 @@ const feed = {
    "sizes": 12,
    "inStock": 4,
    "fit": 33664,
-   "womens": "ino2636",
-   "wfit": 1080
+   "womens": "ino2635",
+   "wfit": 8188
   },
   "ino2614": {
    "price": 139.99,
@@ -1069,10 +1069,10 @@ const feed = {
    "price": 139.99,
    "sale": 97.99,
    "sizes": 15,
-   "inStock": 2,
-   "fit": 48,
+   "inStock": 4,
+   "fit": 81968,
    "womens": "miz6746",
-   "wfit": 65406
+   "wfit": 65534
   },
   "miz6786": {
    "price": 189.99,
@@ -1211,7 +1211,7 @@ const feed = {
    "sizes": 13,
    "inStock": 2,
    "fit": 640,
-   "womens": "new696799",
+   "womens": "new696781",
    "wfit": 16376
   },
   "new696682": {
@@ -1239,7 +1239,7 @@ const feed = {
    "inStock": 3,
    "fit": 20736,
    "womens": "new696811",
-   "wfit": 14200
+   "wfit": 14328
   },
   "new696844": {
    "price": 109.99,
@@ -1293,16 +1293,16 @@ const feed = {
    "inStock": 1,
    "fit": 16,
    "womens": "nik25780",
-   "wfit": 1640
+   "wfit": 616
   },
   "nik23927": {
    "price": 54.99,
    "sale": 44.99,
    "sizes": 14,
-   "inStock": 4,
-   "fit": 43136,
+   "inStock": 3,
+   "fit": 41088,
    "womens": "nik26235",
-   "wfit": 16368
+   "wfit": 16336
   },
   "nik24203": {
    "price": 129.99,
@@ -1342,7 +1342,7 @@ const feed = {
    "sizes": 14,
    "inStock": 14,
    "fit": 393200,
-   "womens": "nik26248",
+   "womens": "nik26801",
    "wfit": 16376
   },
   "nik25686": {
@@ -1352,7 +1352,7 @@ const feed = {
    "inStock": 1,
    "fit": 16,
    "womens": "nik24605",
-   "wfit": 3583
+   "wfit": 4095
   },
   "nik25690": {
    "price": 79.99,
@@ -1370,14 +1370,14 @@ const feed = {
    "inStock": 11,
    "fit": 129968,
    "womens": "nik26086",
-   "wfit": 1280
+   "wfit": 1344
   },
   "nik25706": {
-   "price": 134.99,
+   "price": 144.99,
    "sale": 107.99,
    "sizes": 14,
-   "inStock": 4,
-   "fit": 114704,
+   "inStock": 5,
+   "fit": 114736,
    "womens": "nik26686",
    "wfit": 16376
   },
@@ -1419,8 +1419,8 @@ const feed = {
    "price": 239.99,
    "sale": 167.99,
    "sizes": 14,
-   "inStock": 8,
-   "fit": 377312,
+   "inStock": 6,
+   "fit": 295392,
    "womens": "nik25781",
    "wfit": 16376
   },
@@ -1430,7 +1430,7 @@ const feed = {
    "sizes": 14,
    "inStock": 1,
    "fit": 32768,
-   "womens": "nik26246",
+   "womens": "nik26826",
    "wfit": 16376
   },
   "nik25774": {
@@ -1457,7 +1457,7 @@ const feed = {
    "sizes": 14,
    "inStock": 14,
    "fit": 393200,
-   "womens": "nik26176",
+   "womens": "nik25814",
    "wfit": 16376
   },
   "nik26091": {
@@ -1609,15 +1609,6 @@ const feed = {
    "womens": "pum3344",
    "wfit": 4088
   },
-  "pum2930": {
-   "price": 149.99,
-   "sale": 74.99,
-   "sizes": 12,
-   "inStock": 1,
-   "fit": 32768,
-   "womens": "pum3223",
-   "wfit": 7192
-  },
   "pum3122": {
    "price": 209.99,
    "sale": 125.99,
@@ -1665,8 +1656,8 @@ const feed = {
    "price": 199.99,
    "sale": null,
    "sizes": 13,
-   "inStock": 12,
-   "fit": 784320
+   "inStock": 11,
+   "fit": 783808
   },
   "sal6833": {
    "price": 229.99,
@@ -1700,7 +1691,7 @@ const feed = {
    "inStock": 13,
    "fit": 786368,
    "womens": "sal7187",
-   "wfit": 16376
+   "wfit": 16248
   },
   "sal7171": {
    "price": 139.99,
@@ -1717,7 +1708,7 @@ const feed = {
    "sizes": 13,
    "inStock": 13,
    "fit": 786368,
-   "womens": "sal7102",
+   "womens": "sal7103",
    "wfit": 16376
   },
   "sal7181": {
@@ -1735,15 +1726,15 @@ const feed = {
    "sizes": 13,
    "inStock": 6,
    "fit": 197568,
-   "womens": "sal7276",
-   "wfit": 13312
+   "womens": "sal6846",
+   "wfit": 224
   },
   "sal7279": {
    "price": 144.99,
    "sale": null,
    "sizes": 13,
-   "inStock": 6,
-   "fit": 570112,
+   "inStock": 7,
+   "fit": 570176,
    "womens": "sal7201",
    "wfit": 16368
   },
@@ -1751,9 +1742,9 @@ const feed = {
    "price": 124.99,
    "sale": null,
    "sizes": 13,
-   "inStock": 11,
-   "fit": 769920,
-   "womens": "sal7204",
+   "inStock": 10,
+   "fit": 769792,
+   "womens": "sal7202",
    "wfit": 16376
   },
   "sal7282": {
@@ -1839,7 +1830,7 @@ const feed = {
    "sizes": 12,
    "inStock": 12,
    "fit": 393152,
-   "womens": "sau5496",
+   "womens": "sau5498",
    "wfit": 16376
   },
   "sau5603": {
@@ -1963,7 +1954,7 @@ const feed = {
    "inStock": 7,
    "fit": 64064,
    "womens": "top63",
-   "wfit": 7160
+   "wfit": 7152
   },
   "und9616": {
    "price": 224.99,
